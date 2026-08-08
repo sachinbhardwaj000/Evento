@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: eventora-backend
+    env: node
+    branch: main
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: MONGO_URI
+        value: ""
+        sync: false
+      - key: JWT_SECRET
+        value: ""
+        sync: false
+      - key: EMAIL_USER
+        value: ""
+        sync: false
+      - key: EMAIL_PASS
+        value: ""
+        sync: false

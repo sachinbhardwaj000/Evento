@@ -1,7 +1,8 @@
 import axios from 'axios';
 
+const defaultProxy = typeof window !== 'undefined' ? '/api/proxy' : 'http://localhost:5000/api';
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000/api',
+    baseURL: import.meta.env.VITE_API_URL ?? defaultProxy,
 });
 
 api.interceptors.request.use((config) => {

@@ -42,6 +42,11 @@ If your backend runs on another device or a different host, set the frontend API
 VITE_API_URL=http://<your-device-ip>:5000/api
 ```
 
+For production or tunnel-based deployment, set `frontend/.env.production` or your Vercel environment variable:
+```env
+VITE_API_URL=https://fancy-monkeys-rescue.loca.lt/api
+```
+
 > **Note**: For `EMAIL_PASS`, you need to generate an "App Password" from your Google Account settings, standard passwords won't work due to 2FA.
 
 ### 2. Run from Outer Folder (Single Terminal)
