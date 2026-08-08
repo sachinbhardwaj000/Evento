@@ -71,7 +71,7 @@ PORT=5000
 ## Step 4: Run the Application!
 
 ### Start the Backend
-Open a terminal inside the `/backend` folder:
+Open a terminal inside the [backend](./backend) folder:
 ```bash
 cd backend
 npm run dev
@@ -82,7 +82,7 @@ If you configured your `MONGO_URI` correctly, the terminal will say:
 
 
 ### Start the Frontend
-Open a new terminal inside the `/frontend` folder:
+Open a new terminal inside the [frontend](./frontend) folder:
 ```bash
 cd frontend
 npm run dev

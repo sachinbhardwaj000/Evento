@@ -61,27 +61,27 @@ npm run dev
 ### 3. Install Dependencies
 Open two separate terminals for the backend and frontend.
 
-**Backend Terminal:**
+**Backend Terminal:** Open the [backend](./backend) folder.
 ```bash
 cd backend
 npm install --legacy-peer-deps
 ```
 
-**Frontend Terminal:**
+**Frontend Terminal:** Open the [frontend](./frontend) folder.
 ```bash
 cd frontend
 npm install
 ```
 
 ### 4. Run the Application Local Servers
-**Run Backend:**
+**Run Backend:** Open the [backend](./backend) folder.
 ```bash
 cd backend
 npm run dev
 ```
 *(Server will run on `http://localhost:5000`)*
 
-**Run Frontend:**
+**Run Frontend:** Open the [frontend](./frontend) folder.
 ```bash
 cd frontend
 npm run dev
