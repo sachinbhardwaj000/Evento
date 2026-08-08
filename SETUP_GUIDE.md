@@ -50,7 +50,7 @@ To send emails automatically (booking confirmations), you need to configure an A
 
 ## Step 3: Configure the Environment Variables (`.env`)
 
-Now that you have your credentials, you need to plug them into the backend. Open the file located at `server/.env` and paste your values:
+Now that you have your credentials, you need to plug them into the backend. Open the file located at `backend/.env` and paste your values:
 
 ```env
 # Paste the MongoDB string you generated (make sure you swapped the password)
@@ -71,9 +71,9 @@ PORT=5000
 ## Step 4: Run the Application!
 
 ### Start the Backend
-Open a terminal inside the `/server` folder:
+Open a terminal inside the `/backend` folder:
 ```bash
-cd server
+cd backend
 npm run dev
 ```
 If you configured your `MONGO_URI` correctly, the terminal will say:
@@ -82,9 +82,9 @@ If you configured your `MONGO_URI` correctly, the terminal will say:
 
 
 ### Start the Frontend
-Open a new terminal inside the `/client` folder:
+Open a new terminal inside the `/frontend` folder:
 ```bash
-cd client
+cd frontend
 npm run dev
 ```
 It will provide a local URL (e.g., `http://localhost:5173/`). Open this in your browser.
